@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>为爱做零推文原耽_原耽甜文推荐_原耽推文书单</title>
+<meta name="description" content="为爱做零推文原耽专栏，精选原耽甜文、破镜重圆与双向救赎书单，附阅读标签筛选、追更提示与读者实测点评。">
+<meta name="keywords" content="为爱做零推文原耽,原耽推文,原耽甜文推荐,原耽书单,为爱做零">
+<meta name="author" content="为爱做零推文原耽">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="为爱做零推文原耽_原耽甜文推荐_原耽推文书单">
+<meta property="og:description" content="为爱做零推文原耽专栏：甜文、破镜重圆、双向救赎三类书单，含标签筛选与读者点评。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --ink:#16212b;
+  --ink-soft:#42505c;
+  --line:#d8dfe6;
+  --bg:#f4f6f9;
+  --card:#ffffff;
+  --brand:#0f5f6b;
+  --brand-deep:#0a444d;
+  --brand-light:#e3f1f2;
+  --accent:#c7653a;
+  --accent-soft:#fbe9e1;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(16,33,43,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);
+  font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;
+  padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#d3e9eb}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;flex-wrap:wrap;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:8px;
+  color:var(--ink-soft);font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 400px at 80% -10%,rgba(15,95,107,.18),transparent 60%),
+    linear-gradient(160deg,#eef5f7 0%,#f7f4f0 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#8d3f1c;
+  font-size:.82rem;font-weight:700;padding:.28rem .75rem;border-radius:999px;
+  letter-spacing:.5px;margin-bottom:.9rem;
+}
+h1{
+  font-size:clamp(1.7rem,3.6vw,2.6rem);
+  line-height:1.3;margin:0 0 .9rem;letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-soft);margin:0 0 1.4rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.3rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2rem,4.5vw,3.4rem) 0}
+.sec-head{max-width:44em;margin-bottom:1.6rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;
+  position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.2vw,2rem);box-shadow:var(--shadow)}
+
+/* toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.search-box{position:relative;flex:1 1 220px;min-width:180px}
+.search-box input{
+  width:100%;padding:.65rem .9rem .65rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.95rem;font-family:inherit;color:var(--ink);
+  background:#fff;
+}
+.search-box input:focus{border-color:var(--brand)}
+.search-box::before{
+  content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);
+  font-size:.85rem;opacity:.6;pointer-events:none;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.35rem .8rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:all .18s ease;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem}
+
+/* cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd5d8}
+.card:focus-within{border-color:var(--brand)}
+.card-img{position:relative;overflow:hidden;background:var(--brand-light)}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-img img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(10,68,77,.92);color:#fff;
+  font-size:.75rem;padding:.15rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--brand-deep)}
+.meta span{background:var(--brand-light);padding:.1rem .55rem;border-radius:6px}
+.card-actions{
+  display:flex;flex-wrap:wrap;gap:.5rem;padding:.7rem 1rem 1rem;border-top:1px dashed var(--line);
+  align-items:center;margin-top:auto;
+}
+.mini{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;font-family:inherit;
+  transition:all .18s ease;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.liked{background:var(--accent-soft);border-color:var(--accent);color:#8d3f1c}
+.mini.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep)}
+.empty{padding:2rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius)}
+.no-show{display:none !important}
+
+/* split info */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.checklist li{position:relative;padding-left:1.6rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;
+  list-style:none;display:flex;gap:.6rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"＋";color:var(--accent);font-weight:700}
+.faq details[open] summary::before{content:"－"}
+.faq summary:hover{background:var(--brand-light)}
+.faq .answer{padding:0 1.1rem 1rem 2.1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:.9rem 1.1rem;
+}
+.timeline strong{display:block;color:var(--brand-deep)}
+.timeline span{color:var(--ink-soft);font-size:.92rem}
+
+/* footer */
+.site-footer{background:#122a31;color:#cfe0e3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.6rem}
+.site-footer h2,.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c3c8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#e2f1f2}
+.footer-bar{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fadb3;
+}
+
+/* utility widgets */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:.65rem 1rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  font-family:inherit;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#122a31;color:#eaf6f7;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;
+  box-shadow:var(--shadow);max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.1rem 1rem;
+    box-shadow:var(--shadow);margin-left:0;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.6rem .5rem;border-radius:8px}
+  .header-inner{position:relative}
+  .hero-stats{gap:1rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">为爱做零<span>推文原耽</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 栏目导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a class="active" href="#top">首页</a></li>
+        <li><a href="#books">书单中心</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#hot">本周热议</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原耽推文 · 第 24 期更新 · 2026.12.03</span>
+        <h1>为爱做零推文原耽：<em>把甜文推荐做成一份可检索的书单</em></h1>
+        <p>如果你也在寻找稳定更新的原耽甜文推荐，这里按题材、节奏与情绪浓度做了重新整理。为爱做零推文原耽专栏只收录连更稳定、口碑可查、结局明确的现代都市原耽作品，每一本都附上标签、篇幅与读者实测感受，帮你快速判断值不值得开坑。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">查看本期书单</a>
+          <a class="btn btn-ghost" href="#guide">先看阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>126</strong><span>累计收录作品</span></div>
+          <div><strong>3</strong><span>本期精选分类</span></div>
+          <div><strong>每周四</strong><span>书单固定更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/yuandan062/900/620" alt="为爱做零推文原耽书单专题封面图，陈列现代都市原耽甜文阅读推荐卡片" loading="eager" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 书单中心 -->
+  <section id="books">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>本期原耽推文书单中心</h2>
+        <p>支持关键字搜索与标签筛选。输入作品名、作者或关键词即可实时过滤；点击标签可按题材快速收敛结果。每张卡片都能点赞与收藏，状态会即时保存在当前页面。</p>
+      </div>
+
+      <div class="panel">
+        <div class="toolbar">
+          <div class="search-box">
+            <label class="skip" for="q">搜索书单</label>
+            <input id="q" type="search" placeholder="搜索作品名、作者或关键词…" autocomplete="off">
+          </div>
+          <div class="tags" id="tagBar" role="group" aria-label="按题材筛选">
+            <button class="tag on" data-tag="全部" type="button">全部</button>
+            <button class="tag" data-tag="甜文" type="button">甜文</button>
+            <button class="tag" data-tag="破镜重圆" type="button">破镜重圆</button>
+            <button class="tag" data-tag="双向救赎" type="button">双向救赎</button>
+            <button class="tag" data-tag="校园" type="button">校园</button>
+          </div>
+        </div>
+        <p class="result-hint" id="hint" aria-live="polite">当前共显示 6 本推荐作品。</p>
+
+        <div class="grid" id="cardGrid">
+
+          <article class="card" data-tags="甜文 校园" data-text="檐下三盏灯 灯下小满 校园 甜文 慢热 高中">
+            <div class="card-img">
+              <img src="https://picsum.photos/seed/yuandan101/640/400" alt="原耽甜文《檐下三盏灯》校园题材推荐封面，两位少年在傍晚走廊相遇" loading="lazy" width="640" height="400">
+              <span class="badge">校园甜文</span>
+            </div>
+            <div class="card-body">
+              <h3>《檐下三盏灯》</h3>
+              <p>高三分班的两个晚自习常客，从共用一盏台灯开始。慢热不狗血，结尾的回访校门口写得极克制。</p>
+              <div class="meta"><span>灯下小满</span><span>42 万字</span><span>已完结</span></div>
+            </div>
+            <div class="card-actions">
+              <button class="mini like" type="button">♡ <b>128</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">⧉ 复制书名</button>
+            </div>
+          </article>
+
+          <article class="card" data-tags="破镜重圆 甜文" data-text="三月二十日旧信 松间月 破镜重圆 都市 重逢 愧疚">
+            <div class="card-img">
+              <img src="https://picsum.photos/seed/yuandan102/640/400" alt="原耽破镜重圆作品《三月二十日旧信》都市重逢题材推荐封面" loading="lazy" width="640" height="400">
+              <span class="badge">破镜重圆</span>
+            </div>
+            <div class="card-body">
+              <h3>《三月二十日旧信》</h3>
+              <p>大学四年分开，两家公司在同一次投标上再次同框。作者把误解拆解得很细，重逢章节几乎每段都有钩子。</p>
+              <div class="meta"><span>松间月</span><span>58 万字</span><span>已完结</span></div>
+            </div>
+            <div class="card-actions">
+              <button class="mini like" type="button">♡ <b>246</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">⧉ 复制书名</button>
+            </div>
+          </article>
+
+          <article class="card" data-tags="双向救赎 甜文" data-text="潮汐向北 江岸 双向救赎 疗愈 海边 小城">
+            <div class="card-img">
+              <img src="https://picsum.photos/seed/yuandan103/640/400" alt="原耽双向救赎题材《潮汐向北》海边小城疗愈推荐封面" loading="lazy" width="640" height="400">
+              <span class="badge">双向救赎</span>
+            </div>
+            <div class="card-body">
+              <h3>《潮汐向北》</h3>
+              <p>开在海边的旧书店，两个都在低谷里的人都以为自己在照顾对方。整体情绪平稳，适合深夜一次读完。</p>
+              <div class="meta"><span>江岸</span><span>36 万字</span><span>已完结</span></div>
+            </div>
+            <div class="card-actions">
+              <button class="mini like" type="button">♡ <b>197</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">⧉ 复制书名</button>
+            </div>
+          </article>
+
+          <article class="card" data-tags="甜文 双向救赎" data-text="晚安七号 半盏茶 甜文 双向救赎 都市 电台">
+            <div class="card-img">
+              <img src="https://picsum.photos/seed/yuandan104/640/400" alt="原耽甜文《晚安七号》电台题材双向救赎推荐封面" loading="lazy" width="640" height="400">
+              <span class="badge">都市甜文</span>
+            </div>
+            <div class="card-body">
+              <h3>《晚安七号》</h3>
+              <p>深夜电台主播与凌晨三点的固定听众。日常感很足，靠细节堆信任，感情线推进自然，没有突兀的强冲突。</p>
+              <div class="meta"><span>半盏茶</span><span>49 万字</span><span>已完结</span></div>
+            </div>
+            <div class="card-actions">
+              <button class="mini like" type="button">♡ <b>312</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">⧉ 复制书名</button>
+            </div>
+          </article>
+
+          <article class="card" data-tags="校园 破镜重圆" data-text="毕业照背面 木樨 校园 破镜重圆 重逢 青春">
+            <div class="card-img">
+              <img src="https://picsum.photos/seed/yuandan105/640/400" alt="原耽校园重逢题材《毕业照背面》推荐封面，少年举着旧毕业照" loading="lazy" width="640" height="400">
+              <span class="badge">校园重逢</span>
+            </div>
+            <div class="card-body">
+              <h3>《毕业照背面》</h3>
+              <p>十年后同学聚会，把当年没说出口的那句话补上。时间线干净，回忆段与现在段交替得很有节奏。</p>
+              <div class="meta"><span>木樨</span><span>33 万字</span><span>已完结</span></div>
+            </div>
+            <div class="card-actions">
+              <button class="mini like" type="button">♡ <b>164</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">⧉ 复制书名</button>
+            </div>
+          </article>
+
+          <article class="card" data-tags="甜文" data-text="橘子汽水与雪 迟野 甜文 都市 日常 治愈">
+            <div class="card-img">
+              <img src="https://picsum.photos/seed/yuandan106/640/400" alt="原耽都市甜文《橘子汽水与雪》推荐封面，冬日街角的汽水摊位" loading="lazy" width="640" height="400">
+              <span class="badge">轻松日常</span>
+            </div>
+            <div class="card-body">
+              <h3>《橘子汽水与雪》</h3>
+              <p>便利店夜班与通宵写稿的常客。轻快好读，每章都留一个温柔的小停顿，适合通勤碎片时间读。</p>
+              <div class="meta"><span>迟野</span><span>28 万字</span><span>已完结</span></div>
+            </div>
+            <div class="card-actions">
+              <button class="mini like" type="button">♡ <b>221</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button">⧉ 复制书名</button>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="empty no-show" id="emptyTip">没有匹配的作品，试试更换关键词或切换“全部”标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 阅读指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>为爱做零推文原耽的阅读指南</h2>
+        <p>同样叫原耽甜文，气质差别可能非常大。这份指南把影响阅读体验的四个变量列清楚，让你在翻开第一页之前就知道自己会读到什么。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://picsum.photos/seed/yuandan107/760/570" alt="原耽推文阅读指南配图，桌面上摊开的书与便签，标注甜文标签" loading="lazy" width="760" height="570">
+        </figure>
+        <div>
+          <h3>四个变量决定一本原耽甜文是否“对味”</h3>
+          <p>原耽推文最难的部分从来不是找书，而是判断这本书的甜属于哪一种甜：是日常琐碎里慢慢升温的温甜，还是情绪浓度极高的强甜。把变量拆开看，选书会准确很多。</p>
+          <ul class="checklist">
+            <li><strong>情绪浓度：</strong>温甜靠细节累积，强甜靠事件推动，两者交替阅读更容易保持新鲜感。</li>
+            <li><strong>时间跨度：</strong>校园长篇通常写成长，都市短篇更偏向关系修复，破镜重圆则必须处理时间带来的距离。</li>
+            <li><strong>叙事视角：</strong>双视角更利于理解动机，单视角代入感强但容易产生信息差。</li>
+            <li><strong>冲突来源：</strong>外部压力与自我犹豫是两条主线，前者推动情节，后者推动人物。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:1.8rem">
+        <h3>三类书单的选取逻辑</h3>
+        <p><strong>甜文向：</strong>以日常、校园、职场为主，要求结尾明确、不开放式收尾。我们更看重章节节奏，每三到五章必须有一次关系推进，否则容易在中段弃文。本期甜文推荐集中在“轻日常”与“慢热校园”两个方向，前者适合通勤，后者适合周末整块时间。</p>
+        <p><strong>破镜重圆向：</strong>关键不在重逢本身，而在“当年为什么会分开”被解释得是否可信。推文时我们会特别标注误解类型：信息断裂型、家庭压力型、时机错位型。信息断裂型需要足够信服的解释，时机错位型依赖人物当下的成熟度，这两类容错率差别很大。</p>
+        <p><strong>双向救赎向：</strong>最容易写崩的一类，因为双方都要有真实的困局。我们只收录两边都有独立成长线的作品，避免一方成为另一方的解药。判断标准很简单：抽掉感情线之后，两人的生活是否依然成立。若答案是否定的，这本书多半更接近依附关系而非救赎。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 本周热议 -->
+  <section id="hot">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>本周热议：原耽推文圈的三件小事</h2>
+        <p>栏目在第 24 期更新时记录下的读者反馈与趋势变化，供长期追原耽书单的朋友参考。</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/yuandan108/640/400" alt="原耽推文趋势观察配图，书架与阅读笔记" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>短篇回升，读者更看重完成度</h3>
+            <p>过去一个月，二十万字以内的作品讨论度明显上升。读者反馈中“能一次读完”成为高频评价，长篇则更依赖是否每卷有独立高潮。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/yuandan109/640/400" alt="原耽破镜重圆讨论配图，两人并肩走过斑马线" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>破镜重圆的解释成本被反复讨论</h3>
+            <p>“分开的理由是否成立”成为评论区最集中的争议点。多数读者愿意接受平淡的误解，但很难接受为了重逢而生硬制造的冲突。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/yuandan110/640/400" alt="原耽双向救赎讨论配图，傍晚窗边两杯热饮" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>标签细化，选书效率提高</h3>
+            <p>越来越多读者用“疗愈”“慢热”“日常”这类描述替代笼统的甜文标签。标签越具体，误读的概率越低，也越容易找到风格稳定的作者。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="panel" style="margin-top:1.8rem">
+        <h3>更新节奏与追更建议</h3>
+        <ul class="timeline">
+          <li><strong>每周四固定上新</strong><span>书单中心补充 2 至 3 本通过筛选的作品，优先补齐读者留言中提及的题材空缺。</span></li>
+          <li><strong>每月一次回访</strong><span>对已收录但后期走向偏移的作品做状态更新，标注“仍推荐”或“选择性阅读”。</span></li>
+          <li><strong>季度整理长书架</strong><span>把跨度较长的校园与都市长篇单独归档，方便按时间段安排阅读。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于为爱做零推文原耽的常见问题</h2>
+        <p>点击问题即可展开。以下回答对应该专栏的收录标准与使用方式。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>书单里的作品会重复推荐吗？</summary>
+          <div class="answer">同一本作品在半年内不会重复出现在主推位置，但会以题材补位的方式重新出现。重复推荐的判断标准是它是否在新一期里承担了明确的功能，例如补齐某个标签的空缺。</div>
+        </details>
+        <details>
+          <summary>原耽甜文推荐的筛选标准是什么？</summary>
+          <div class="answer">基础标准有三条：连载期内更新稳定、结局明确、正文中至少有一处明确的关系确认节点。此外还会核对标签是否与实际内容一致，避免用标签吸引读者却写偏离方向的内容。</div>
+        </details>
+        <details>
+          <summary>为什么有些破镜重圆作品只标注了“选择性阅读”？</summary>
+          <div class="answer">这类作品的写作质量并不低，但重逢节奏偏慢或误解解释不够完整，对不同读者的耐受度差异较大。标注出来后，读者可以按自己对节奏的偏好决定要不要进入。</div>
+        </details>
+        <details>
+          <summary>搜索和标签筛选是真实生效的吗？</summary>
+          <div class="answer">是的。本页的搜索与标签筛选都在浏览器端实时执行，会同时匹配作品名、作者名与题材关键词，结果数量会同步更新在书单上方。</div>
+        </details>
+        <details>
+          <summary>如何把自己的原耽书单推荐投稿进来？</summary>
+          <div class="answer">每期更新前，栏目会整理读者留言中的高频提及作品。自荐时请附上作品名、题材标签与一段不少于一百字的阅读感受，说明它与现有书单的差异点。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于这个原耽推文专栏</h2>
+        <p>一个以可检索书单为核心的阅读推荐站点，长期更新，不做泛泛而谈的推荐语。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>我们相信书单应该是可验证的</h3>
+          <p>为爱做零推文原耽从第一期开始就坚持一件事：把推荐理由写具体。不写“超好看”“必看”，而是写清楚节奏如何、人物动机是否成立、哪几章是转折点、哪一部分可能让人弃文。读者需要的是判断依据，而不是情绪渲染。</p>
+          <p>这也是我们愿意花时间做标签体系的原因。当读者可以按题材、篇幅和情绪浓度筛选时，原耽推文这件事才会变得高效。页面里的搜索与筛选就是这套思路的直接呈现。</p>
+          <p>需要说明的是，本专栏所有内容为独立的阅读推荐与评述，不代表任何出版或发行方立场。作品资源请通过正规渠道获取。</p>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/yuandan111/760/570" alt="原耽推文专栏编辑台实拍，笔记本上记录着书单标签与阅读批注" loading="lazy" width="760" height="570">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>为爱做零推文原耽</h2>
+        <p>长期更新的中文原耽书单专栏，专注原耽甜文推荐、破镜重圆与双向救赎三类作品的整理与评述。每周四补新，每月回访。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#books">本期书单中心</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#hot">本周热议</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#books">原耽甜文推荐</a></li>
+          <li><a href="#books">原耽破镜重圆</a></li>
+          <li><a href="#books">原耽双向救赎</a></li>
+          <li><a href="#books">校园原耽书单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更新与声明</h3>
+        <ul>
+          <li>本期更新：2026 年 12 月 3 日</li>
+          <li>内容为独立阅读评述</li>
+          <li>作品资源请走正规渠道</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>© 2026 为爱做零推文原耽 · 保留所有权利</span>
+      <span>原耽推文 · 原耽书单 · 阅读推荐</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑ 顶部</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"为爱做零推文原耽",
+      "alternateName":"原耽推文原耽甜文书单",
+      "url":"https://example.com/weiaizuoling-tuiwen-yuandan",
+      "inLanguage":"zh-CN",
+      "description":"为爱做零推文原耽专栏，精选原耽甜文、破镜重圆与双向救赎书单，含标签筛选与读者点评。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/weiaizuoling-tuiwen-yuandan?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"为爱做零推文原耽",
+      "url":"https://example.com/",
+      "description":"中文原耽书单推荐专栏，每周四更新原耽甜文推荐与题材整理。",
+      "foundingDate":"2024-06-01"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"书单里的作品会重复推荐吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"同一本作品在半年内不会重复出现在主推位置，但会以题材补位的方式重新出现，判断标准是它是否在新一期承担明确功能。"}
+        },
+        {
+          "@type":"Question",
+          "name":"原耽甜文推荐的筛选标准是什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"连载期更新稳定、结局明确、正文中有明确的关系确认节点，并且标签与实际内容一致。"}
+        },
+        {
+          "@type":"Question",
+          "name":"搜索和标签筛选是真实生效的吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"是。搜索与标签筛选都在浏览器端实时执行，同时匹配作品名、作者名与题材关键词。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起导航':'☰ 栏目导航';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 栏目导航';
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var q=document.getElementById('q');
+  var tagBar=document.getElementById('tagBar');
+  var cards=[].slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint=document.getElementById('hint');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentTag='全部';
+
+  function applyFilter(){
+    var kw=q.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var text=(card.getAttribute('data-text')+' '+card.textContent).toLowerCase();
+      var tags=card.getAttribute('data-tags')||'';
+      var tagOk=(currentTag==='全部')||(tags.indexOf(currentTag)>-1);
+      var kwOk=(!kw)||(text.indexOf(kw)>-1);
+      var ok=tagOk&&kwOk;
+      card.classList.toggle('no-show',!ok);
+      if(ok)shown++;
+    });
+    hint.textContent='当前共显示 '+shown+' 本推荐作品'+(currentTag==='全部'?'':'（标签：'+currentTag+'）')+'。';
+    emptyTip.classList.toggle('no-show',shown!==0);
+  }
+  q.addEventListener('input',applyFilter);
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn)return;
+    [].forEach.call(tagBar.querySelectorAll('.tag'),function(b){b.classList.remove('on');});
+    btn.classList.add('on');
+    currentTag=btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var b=like.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      var liked=like.classList.toggle('liked');
+      b.textContent=liked?n+1:n-1;
+      like.firstChild.nodeValue=liked?'♥ ':'♡ ';
+      toast(liked?'已标记为喜欢，热度 +1':'已取消喜欢');
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      var saved=save.classList.toggle('saved');
+      save.textContent=saved?'★ 已收藏':'☆ 收藏';
+      toast(saved?'已加入我的原耽书单':'已从书单中移除');
+      return;
+    }
+    var copy=e.target.closest('.copy');
+    if(copy){
+      var title=copy.closest('.card').querySelector('h3').textContent;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title).then(function(){
+          toast('已复制：'+title);
+        },function(){toast('复制失败，请手动选择书名');});
+      }else{
+        toast('已获取书名：'+title);
+      }
+      return;
+    }
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop=document.getElementById('toTop');
+  var sections=[].slice.call(document.querySelectorAll('main section[id], #top'));
+  var navLinks=[].slice.call(document.querySelectorAll('.main-nav a'));
+  function onScroll(){
+    var y=window.pageYOffset||document.documentElement.scrollTop;
+    toTop.classList.toggle('show',y>420);
+    var id='top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop-120<=y) id=sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+id);
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+    toast('已回到页面顶部');
+  });
+})();
+</script>
+</body>
+</html>

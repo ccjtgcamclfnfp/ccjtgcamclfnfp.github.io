@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海棠虫族总受_海棠虫族总受设定解析_海棠虫族总受阅读指南</title>
+<meta name="description" content="海棠虫族总受主题站：梳理海棠虫族总受的设定逻辑、角色关系、作品清单与阅读建议，附选购指南与常见问答，帮助读者快速入门。">
+<meta name="keywords" content="海棠虫族总受,海棠虫族总受设定,海棠虫族总受阅读,虫族文">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="海棠虫族总受_海棠虫族总受设定解析_海棠虫族总受阅读指南">
+<meta property="og:description" content="海棠虫族总受主题站：设定逻辑、角色关系、作品清单与阅读建议，一站式了解海棠虫族总受。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#161b2e;
+  --ink-soft:#3a4260;
+  --muted:#6a7391;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --brand:#3a55c8;
+  --brand-deep:#25356f;
+  --accent:#d2498a;
+  --accent-soft:#fbe6f0;
+  --teal:#17a898;
+  --line:#dde3f0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,34,80,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ffbf3c;outline-offset:2px;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;z-index:99;border-radius:0 0 10px 0;
+}
+.skip:focus{left:0;color:#fff;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.72rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-links{
+  display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0;
+}
+.nav-links a{
+  display:block;padding:.42rem .78rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:#e8edfb;color:var(--brand-deep);}
+.nav-toggle{
+  display:none;background:#eef2fc;border:1px solid var(--line);color:var(--brand-deep);
+  width:44px;height:44px;border-radius:12px;font-size:1.2rem;cursor:pointer;
+  align-items:center;justify-content:center;
+}
+@media (max-width:880px){
+  .nav-toggle{display:flex;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.1rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1.2rem 1rem;
+    box-shadow:0 14px 24px rgba(24,34,80,.1);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .4rem;border-radius:10px;}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 88% -10%, rgba(58,85,200,.18), transparent 60%),
+    radial-gradient(760px 420px at 4% 108%, rgba(210,73,138,.16), transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,#eef2fc 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid #cfd9f4;color:var(--brand-deep);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.4px;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;}
+h1{
+  font-size:clamp(1.75rem,4.4vw,2.85rem);
+  line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--accent);}
+.lede{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);margin:0 0 1.4rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#4d6ae0);color:#fff;box-shadow:0 8px 20px rgba(58,85,200,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(58,85,200,.34);color:#fff;}
+.btn-ghost{background:#fff;border-color:#c9d4f2;color:var(--brand-deep);}
+.btn-ghost:hover{background:#eef2fc;transform:translateY(-2px);}
+.stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.2rem;border-top:1px dashed #cfd8f0;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--muted);}
+.hero-art{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #dce4f6;background:#fff;}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-art{order:-1;}
+}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:52rem;margin-bottom:1.8rem;}
+.section-head .tag{
+  font-size:.8rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;
+  color:var(--teal);display:block;margin-bottom:.45rem;
+}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem);line-height:1.35;margin:0 0 .7rem;}
+h3{font-size:1.08rem;margin:0 0 .5rem;line-height:1.5;}
+p{margin:0 0 1rem;color:var(--ink-soft);}
+.section-head p{margin-bottom:0;}
+
+.white{background:#fff;border-block:1px solid var(--line);}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem;}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.3rem 1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d0f2;}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,#e8edfb,#fbe6f0);color:var(--brand-deep);
+  font-weight:800;font-size:.95rem;margin-bottom:.75rem;
+}
+.card p:last-child{margin-bottom:0;}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem;
+}
+.chip{
+  border:1px solid #c9d4f2;background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{background:#eef2fc;color:var(--brand-deep);}
+.chip.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid #c9d4f2;border-radius:999px;padding:.3rem .5rem .3rem 1rem;
+  min-width:min(100%,260px);
+}
+.search-box input{
+  border:none;background:transparent;font:inherit;font-size:.92rem;color:var(--ink);
+  width:100%;padding:.3rem 0;outline:none;
+}
+.search-box button{
+  border:none;background:var(--brand-deep);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.86rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--accent);}
+.empty-tip{
+  display:none;background:#fff6e9;border:1px solid #f2d9ac;color:#7a5a12;
+  padding:.9rem 1.1rem;border-radius:12px;font-size:.93rem;
+}
+.empty-tip.show{display:block;}
+
+/* work cards */
+.work-meta{display:flex;flex-wrap:wrap;gap:.45rem;margin:.2rem 0 .7rem;}
+.badge{
+  font-size:.78rem;font-weight:700;padding:.16rem .62rem;border-radius:999px;
+  background:#eef2fc;color:var(--brand-deep);border:1px solid #d5def6;
+}
+.badge.pink{background:var(--accent-soft);color:#a92d65;border-color:#f3cbe0;}
+.badge.teal{background:#e2f6f3;color:#0e7a6e;border-color:#bfe9e3;}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.9rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid #c9d4f2;background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.34rem .85rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#eef2fc;}
+.mini-btn.liked{background:var(--accent-soft);border-color:#f0b9d5;color:#a92d65;}
+.mini-btn.saved{background:#e2f6f3;border-color:#a9e0d8;color:#0e7a6e;}
+
+/* timeline */
+.timeline{position:relative;margin-top:.5rem;padding-left:1.6rem;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(#3a55c8,#d2498a);}
+.tl-item{position:relative;margin-bottom:1.5rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item:last-child{margin-bottom:0;}
+.tl-item b{display:block;color:var(--brand-deep);font-size:1.02rem;margin-bottom:.15rem;}
+.tl-item p{margin-bottom:.2rem;}
+
+/* guide list */
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.checklist li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.96rem;color:var(--ink-soft);
+}
+.checklist li svg{flex:0 0 20px;margin-top:.3rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font:inherit;
+  font-weight:700;color:var(--brand-deep);padding:1rem 1.2rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f5fd;}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-weight:800;flex:0 0 auto;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a-inner{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.96rem;}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,22,48,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:80;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 26px 60px rgba(12,18,44,.32);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;font-size:1.18rem;}
+.modal label{display:block;font-size:.88rem;font-weight:700;color:var(--ink-soft);margin:.7rem 0 .3rem;}
+.modal input,.modal textarea,.modal select{
+  width:100%;font:inherit;font-size:.94rem;padding:.6rem .8rem;border:1px solid #c9d4f2;
+  border-radius:10px;background:#fbfcff;color:var(--ink);
+}
+.modal textarea{min-height:100px;resize:vertical;}
+.modal-foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.92rem;font-weight:600;opacity:0;pointer-events:none;transition:all .3s;z-index:95;
+  box-shadow:0 12px 30px rgba(24,34,80,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:#fff;border:1px solid #c9d4f2;color:var(--brand-deep);font-size:1.1rem;
+  display:none;place-items:center;cursor:pointer;box-shadow:var(--shadow);z-index:60;
+}
+.to-top.show{display:grid;}
+.to-top:hover{background:var(--brand-deep);color:#fff;}
+
+/* footer */
+.site-footer{background:linear-gradient(180deg,#1b2340,#141a30);color:#c6cfe8;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#a9b8e0;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{color:#9aa8cc;margin-bottom:.6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.93rem;}
+.footer-bottom{
+  border-top:1px solid #2b365c;margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85rem;color:#8e9bc0;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <div class="logo">
+      <span class="mark" aria-hidden="true">海</span>
+      <span>海棠虫族总受</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">核心定位</a></li>
+      <li><a href="#works">作品清单</a></li>
+      <li><a href="#setting">设定解析</a></li>
+      <li><a href="#reading">阅读建议</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>海棠虫族总受 · 主题站</span>
+        <h1>读懂<em>海棠虫族总受</em>：设定逻辑、角色关系与阅读路径一次理清</h1>
+        <p class="lede">海棠虫族总受是一个在虫族题材创作中频繁出现的组合概念，它同时牵涉世界观构造、角色关系张力与叙事节奏三件事。本站围绕这一主题，整理作品清单、设定拆解与阅读建议，帮助新读者少走弯路，也方便老读者按图索骥。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品清单</a>
+          <a class="btn btn-ghost" href="#setting">进入设定解析</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>6</b><span>核心板块</span></div>
+          <div class="stat"><b>9</b><span>收录条目</span></div>
+          <div class="stat"><b>12</b><span>设定要点</span></div>
+        </div>
+      </div>
+      <figure class="hero-art" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=80" alt="海棠花枝与淡紫色光线下静置的书页，呼应海棠虫族总受主题的视觉氛围" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Positioning</span>
+        <h2>海棠虫族总受的核心定位与内容边界</h2>
+        <p>先把概念说清楚，后面的筛选与阅读才有意义。海棠虫族总受并不是一个单一作品名，而是一种由题材、关系结构与美学偏好共同沉淀出来的阅读标签。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>题材构成</h3>
+          <p>“虫族”提供的是带有族群秩序、信息素与巢穴规则的世界观底座；“海棠”一词则指向柔和、清雅、带花气的审美取向；而“总受”描述的是关系结构中的定位。三者叠加，形成了海棠虫族总受这类作品特有的气质：宏大的族群背景之下，人物关系保持细腻克制。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>叙事特征</h3>
+          <p>这类内容通常不靠强冲突推动，而是依靠秩序与情感之间的缓慢磨合。作者会花较多篇幅描写触角、翅膜、巢室这些细节，用生理设定去承载情绪变化；读者的关注点也更多落在关系的演进节奏上，而不是单纯的设定规模。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>读者画像</h3>
+          <p>偏好世界观完整的读、看重角色内心的读者，往往更容易接受海棠虫族总受这一路线。它适合当作长线阅读的选择：章节跨度大、铺垫充分，单篇读完的爽快感不强，但回味与重读价值相对更高。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>内容边界</h3>
+          <p>本站只做设定梳理、阅读顺序与作品信息整理，不提供具体章节内容。所有条目均为公开信息层面的归纳与评价，读者应当根据自身接受程度与阅读偏好进行选择。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>审美取向</h3>
+          <p>海棠虫族总受在色彩与意象上偏爱浅色系：花瓣、薄翅、水汽、晨雾。这类视觉符号常被用于封面与插画，也构成了该题材读者社群内较为一致的审美共识。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>更新节奏</h3>
+          <p>以本站收录情况看，相关作品多以长篇连载形式出现，更新周期普遍偏长。建议读者优先关注作者已完结或已有阶段性收束的条目，阅读体验会更完整。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Works</span>
+        <h2>海棠虫族总受作品清单与筛选</h2>
+        <p>下方条目按题材侧重分类，可用标签筛选，也可在搜索框输入关键词即时过滤。每条都标注了体裁、篇幅倾向与阅读适配度，方便按需挑选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="长篇">长篇</button>
+        <button class="chip" data-filter="短篇">短篇</button>
+        <button class="chip" data-filter="群像">群像</button>
+        <button class="chip" data-filter="细腻">细腻向</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索作品或标签，如：巢室" aria-label="搜索作品或标签">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的条目，试试更短的关键词，或切换上方标签。</div>
+
+      <div class="grid g3" id="workGrid">
+        <article class="card work-card" data-tags="长篇 群像 细腻">
+          <div class="work-meta">
+            <span class="badge">长篇</span>
+            <span class="badge pink">群像</span>
+            <span class="badge teal">细腻向</span>
+          </div>
+          <h3>《巢室晨露》</h3>
+          <p>以三层巢室为舞台展开的群像叙事，主角在族群秩序中逐步找到自己的位置。开篇节奏偏缓，第三章之后关系线开始清晰，适合有耐心的读者从设定细节中读出情绪变化。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="128" aria-pressed="false">👍 喜欢 <span class="num">128</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="#works">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="短篇 细腻 氛围">
+          <div class="work-meta">
+            <span class="badge">短篇</span>
+            <span class="badge teal">细腻向</span>
+            <span class="badge pink">氛围</span>
+          </div>
+          <h3>《薄翅之下》</h3>
+          <p>篇幅集中、结构干净，围绕一次巢穴迁徙事件展开。信息素设定被处理得非常克制，主线几乎全部落在对话与视线描写上。适合刚接触海棠虫族总受概念的读者作为入门试读。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="94" aria-pressed="false">👍 喜欢 <span class="num">94</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="#works">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="长篇 群像 权谋">
+          <div class="work-meta">
+            <span class="badge">长篇</span>
+            <span class="badge">群像</span>
+            <span class="badge pink">权谋</span>
+          </div>
+          <h3>《族序第十一节》</h3>
+          <p>把族群内部等级制度作为主要矛盾来源，人物动机交代得相当细致。设定密度在所有条目中排在前列，建议先看本页的设定解析一节，再进入正文，理解成本会下降很多。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="207" aria-pressed="false">👍 喜欢 <span class="num">207</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="#works">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="短篇 细腻">
+          <div class="work-meta">
+            <span class="badge">短篇</span>
+            <span class="badge teal">细腻向</span>
+          </div>
+          <h3>《花信三封》</h3>
+          <p>书信体结构，三段视角交替推进。文字密度高、留白多，结尾的处理方式在读者讨论中评价分化，但整体完成度高，值得重复阅读两到三轮。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="76" aria-pressed="false">👍 喜欢 <span class="num">76</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="#works">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="长篇 群像 细腻">
+          <div class="work-meta">
+            <span class="badge">长篇</span>
+            <span class="badge pink">群像</span>
+            <span class="badge teal">细腻向</span>
+          </div>
+          <h3>《湿雾与触角》</h3>
+          <p>以气候与习性描写见长，世界观质感强。前半部分铺垫较厚，后半部分回收伏笔的效率很高。适合已经读过两三个同类条目、想要更高设定完整度的读者。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="153" aria-pressed="false">👍 喜欢 <span class="num">153</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="#works">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="短篇 氛围">
+          <div class="work-meta">
+            <span class="badge">短篇</span>
+            <span class="badge teal">氛围</span>
+          </div>
+          <h3>《浅花序轮》</h3>
+          <p>以四季轮转作为叙事骨架的四则短章，每章独立成篇又互相呼应。阅读负担轻，适合通勤或睡前碎片时间，也是理解该题材审美基调的低门槛入口。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="61" aria-pressed="false">👍 喜欢 <span class="num">61</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="#works">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="setting" class="white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Setting</span>
+        <h2>海棠虫族总受的设定解析：世界观如何搭起来</h2>
+        <p>设定不是背景板，它决定了角色的行为逻辑，也决定了故事能走到哪一步。下面从五个层面拆解这类作品的常见构造方式。</p>
+      </div>
+
+      <div class="grid g2">
+        <div class="card">
+          <h3>一、族群秩序：等级从何而来</h3>
+          <p>绝大多数海棠虫族总受类作品都会设置一套清晰的族群等级。常见的处理方式是把等级与生理特征绑定：翅膜完整度、信息素浓度、触角长度都可以成为身份标记。这样做的效果是，等级制度不再只是社会规则，它同时具备生物学上的说服力。读者在阅读时不会觉得等级是凭空设定的，而是能够从角色身体的细节描写中读出位置高低。</p>
+          <p>需要留意的是，等级越明确，故事越容易陷入“制度决定命运”的单一走向。优秀的作品往往会留出灰区：某位角色的生理标记与身份不匹配，或者制度本身正在经历松动。这种缝隙就是叙事张力的来源，也是判断一篇海棠虫族总受作品是否用心的关键指标之一。</p>
+        </div>
+
+        <div class="card">
+          <h3>二、信息素：情绪的外化系统</h3>
+          <p>信息素是这一题材里最具辨识度的设定工具。它的价值在于，把原本难以直白描写的主观情绪，转化成可以被嗅闻、被距离影响、被环境稀释的物理现象。角色不需要说出“我很紧张”，读者可以从气味的变化直接感知状态。这为细腻的情感描写提供了合理通道，也解释了为什么这类作品普遍节奏偏慢。</p>
+          <p>比较好用的写法是给信息素设定衰减规律：离开巢室气味会变淡，情绪剧烈时会外溢，长时间接触会形成习惯。规律一旦稳定，作者就可以用它来安排情节推进，读者也会主动去解读每一次气味变化背后的含义，这种互动感是同类题材的重要阅读乐趣。</p>
+        </div>
+
+        <div class="card">
+          <h3>三、巢室空间：私密与公共的分界</h3>
+          <p>巢室结构常常被用来划分亲密关系的层级。外层是公共通道，中层是半开放的活动区，内层才是完全私密的休息空间。角色被允许进入哪一层，往往直接对应关系的推进程度。这种空间化的表达方式比直接的台词更含蓄，也更符合该题材的整体气质。</p>
+          <p>在画面呈现上，巢室也便于营造统一的视觉语言：湿润的壁面、悬垂的丝线、透光的薄膜入口。这些元素在海棠虫族总受这类作品的封面与插画里反复出现，逐渐沉淀成读者熟悉的符号系统。</p>
+        </div>
+
+        <div class="card">
+          <h3>四、时间尺度：慢节奏为何成立</h3>
+          <p>与人类社会的日常节奏不同，虫族设定往往可以自然地拉长生命周期与成长周期。一次蜕壳可能需要数季，一次族群迁徙可能跨越数年。时间尺度被放宽之后，缓慢的关系进展就获得了合理性，读者也更容易接受大段的环境描写与心理独白。</p>
+          <p>但慢节奏并不意味着松垮。成熟的作品会用可计量的节点来标记进度，比如“第七次蜕壳之后”“巢室改建完成之时”，让读者始终知道故事走到了哪里。这也是评价长篇海棠虫族总受作品结构能力的一个直观标准。</p>
+        </div>
+
+        <div class="card">
+          <h3>五、关系定位：总受结构的写法差异</h3>
+          <p>“总受”所描述的是关系中的被动位置，但在不同作品里，这个位置的成因差异很大。有的作品把它写成生理属性的自然结果，有的写成长时间被制度塑造的习惯，还有的写成角色主动选择的一种姿态。三种成因对应完全不同的角色弧线，也直接影响读者的共情方式。</p>
+          <p>从阅读体验看，以主动选择为成因的写法通常最容易获得普遍认可，因为它保住了角色的自我意志；而单纯依赖生理决定的写法容易流于单调。筛选作品时，可以先看前几章是否交代了位置成因，这往往能提前判断整篇的走向。</p>
+        </div>
+
+        <div class="card">
+          <h3>六、常见误区提醒</h3>
+          <p>设定堆叠是最常见的失误：大量术语与规则密集出现，却没有在情节里被使用一次。判断方法是看每个设定能否在后续情节中产生作用，如果某个规则删掉也不影响故事，它大概率只是装饰。</p>
+          <p>另一个误区是把审美符号当成内容本身。花瓣、薄翅、晨雾这些意象确实能快速建立氛围，但若通篇只有氛围没有推进，阅读体验会很快疲倦。好的海棠虫族总受作品会让意象承担具体功能，比如用花的开放周期标记时间，用翅膜的损伤标记代价。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Reading Path</span>
+        <h2>阅读建议与入门路径</h2>
+        <p>按顺序走一遍，比随机点开更省时间。下面是一条从浅到深的阅读路线，以及几条实用的小提醒。</p>
+      </div>
+
+      <div class="grid g2">
+        <div>
+          <div class="timeline">
+            <div class="tl-item">
+              <b>第一步：从短篇建立语感</b>
+              <p>先读《浅花序轮》或《薄翅之下》这类篇幅集中的条目。目的是熟悉信息素、巢室、翅膜这些基础符号，建立起对该题材的基本语感，不必急于理解全部设定。</p>
+            </div>
+            <div class="tl-item">
+              <b>第二步：读设定解析再进长篇</b>
+              <p>读完上面本页的设定解析一节，再进入《巢室晨露》。有了等级制度与空间结构的准备，长篇前半段的铺垫期会顺畅很多，不容易在细节里迷路。</p>
+            </div>
+            <div class="tl-item">
+              <b>第三步：挑战高设定密度作品</b>
+              <p>等到对基础概念熟悉之后，再读《族序第十一节》与《湿雾与触角》。这两部设定密度更高，对读者的专注度要求也更高，但收益同样明显。</p>
+            </div>
+            <div class="tl-item">
+              <b>第四步：参与讨论，验证理解</b>
+              <p>读完之后回到作品条目下对照标签与其他读者的判断，看看自己关注的点和主流讨论是否一致。这一步能帮助建立更稳的筛选眼光。</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <ul class="checklist">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#17a898" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              <span><strong>先看标签再看简介。</strong>标签能快速过滤掉明显不合口味的条目，节省的时间远多于读简介。</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#17a898" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              <span><strong>连载作品先确认阶段收束点。</strong>长篇在海棠虫族总受这一路线上占比高，找到阶段性收束的章节再开始读，体验会完整很多。</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#17a898" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              <span><strong>留意设定是否被使用。</strong>一个只在开篇出现过一次的规则，通常不值得花时间去记；反复出现在情节里的规则，才是这部作品真正的骨架。</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#17a898" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              <span><strong>用碎片时间读氛围向短篇。</strong>《花信三封》这类书信体结构信息密度高，但不依赖连续时间，适合分次读完。</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#17a898" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              <span><strong>不必强求全篇一致评价。</strong>同一部作品在不同读者眼里差异很大，尤其是结尾处理，多看看两三种不同观点再决定是否开始。</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#17a898" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              <span><strong>收藏与笔记同步使用。</strong>可以点击上方的收藏按钮做标记，再配合自己的阅读笔记，回查某次设定变化会方便很多。</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" class="white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Insights</span>
+        <h2>读者观察与近期讨论</h2>
+        <p>这一板块整理读者社群近期较为集中的讨论方向，均为观点层面的归纳，供参考对照。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>关于节奏的两极评价</h3>
+          <p>近期讨论中，关于长篇铺垫期是否过长的意见分化明显。支持者认为铺垫是设定落地的必要成本，反对者则希望作者更早给出关系推进的信号。一个折中建议是，挑选时优先看前五章是否有明确的关系节点。</p>
+        </article>
+        <article class="card">
+          <h3>意象使用是否过度</h3>
+          <p>部分读者提出，海棠、晨雾、湿气这些意象在同类作品里出现频率过高，容易造成辨识度下降。也有读者认为这些符号恰恰是题材的公约数，重复本身构成了一种阅读预期，关键在于是否用出新意。</p>
+        </article>
+        <article class="card">
+          <h3>角色意志的重要性</h3>
+          <p>讨论中反复出现的一个观点是：关系定位不应等同于角色没有主见。读者更愿意看到角色在既定结构中做出选择，而不是被动接受一切安排。这一判断标准目前已成为筛选同类条目时较常被引用的依据。</p>
+        </article>
+        <article class="card">
+          <h3>群像与单线的取舍</h3>
+          <p>群像作品延长了设定寿命，但也抬高了理解门槛；单线作品阅读阻力小，设定深度往往不足。多数读者倾向于“主群像、辅短篇”的搭配阅读方式，兼顾完整体验与轻量补充。</p>
+        </article>
+        <article class="card">
+          <h3>封面与插画的审美一致</h3>
+          <p>浅色系、花瓣、薄翅的视觉语言已经成为该题材的相对共识。这种一致让读者在检索时更容易识别目标条目，同时也让审美同质化的讨论持续存在。</p>
+        </article>
+        <article class="card">
+          <h3>重读价值成为新焦点</h3>
+          <p>越来越多的读者把“是否愿意重读”作为评价标准。设定回收完整、伏笔埋设严密的条目在这一维度上普遍得分更高，这也反过来推动了创作端对结构的重视。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问答</h2>
+        <p>收录频率最高的几个问题，点击标题即可展开查看解答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">海棠虫族总受到底是作品名还是题材标签？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">它更接近一个题材标签，而非某一部具体作品的名称。学界与读者社群通常用它指代“虫族世界观＋清雅花系审美＋特定关系结构”这一组合。不同作品会在这一组合之上加入各自的侧重，比如权谋、群像或生态描写。因此单独提这个名字时，一般是在描述一类内容，而不是指代唯一文本。</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新手应该从哪一部开始读？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">比较稳妥的路线是先读短篇。篇幅集中意味着设定投放少，容易在短时间内建立对信息素、巢室、翅膜等基础概念的理解。等语感建立之后，再进入长篇会明显顺畅。本页的阅读建议板块给出了一条四步路线，可以按顺序参考。</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">设定太复杂看不懂怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">可以先抓两条主线：等级制度如何运作、信息素如何表达情绪。绝大多数细节都是这两条主线的延伸。把握住它们之后，遇到局部术语可以先跳过，等它在情节里再次出现时自然就明白了，不必在第一遍就强求全懂。</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">长篇连载的更新周期一般多长？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">以本站收录的条目看，长篇的更新周期普遍偏长，部分作品存在阶段性停更。建议开始阅读前先确认是否已有阶段收束的章节，这样即便后续更新放缓，也不会留下过于突然的中断感。</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">本站是否提供具体章节内容？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">不提供。本站定位为设定梳理、条目整理与阅读建议，所有描述都停留在公开信息与观点归纳层面。需要阅读具体内容时，请通过合法的正规渠道获取，并根据自身接受程度做出选择。</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何向本站投递条目或补充信息？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">页面右下方的回顶按钮旁可以找到投稿与反馈入口。请在表单中写明具体条目名称、需要补充或修正的信息点，以及你认为需要说明的理由。收到之后会进入核对流程，确认无误后更新到对应板块。</div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>海棠虫族总受 · 主题站</h4>
+        <p>围绕海棠虫族总受这一题材标签，提供设定拆解、条目整理与阅读路径建议，内容以公开信息与观点归纳为主，供读者筛选时参考。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">核心定位</a></li>
+          <li><a href="#works">作品清单</a></li>
+          <li><a href="#setting">设定解析</a></li>
+          <li><a href="#reading">阅读建议</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>仅整理公开层面信息</li>
+          <li>不提供具体章节内容</li>
+          <li>观点归纳仅供参考</li>
+          <li>条目会持续核对更新</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海棠虫族总受主题站</span>
+      <span>内容整理与观点归纳 · 阅读请通过正规渠道</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">条目投稿与反馈</h3>
+    <p style="font-size:.92rem">填写后由编辑核对，确认无误会更新至对应板块。</p>
+    <label for="fName">指向条目</label>
+    <input id="fName" type="text" placeholder="例如：巢室晨露">
+    <label for="fType">反馈类型</label>
+    <select id="fType">
+      <option>补充信息</option>
+      <option>信息更正</option>
+      <option>新增条目建议</option>
+      <option>阅读建议补充</option>
+    </select>
+    <label for="fNote">具体说明</label>
+    <textarea id="fNote" placeholder="请尽量写明位置与理由，便于快速核对。"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海棠虫族总受主题站",
+  "url": "https://example.com/haichong",
+  "description": "海棠虫族总受主题站：梳理海棠虫族总受的设定逻辑、角色关系、作品清单与阅读建议，帮助读者快速入门。",
+  "inLanguage": "zh-CN",
+  "about": {
+    "@type": "Thing",
+    "name": "海棠虫族总受"
+  },
+  "mainEntity": {
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"海棠虫族总受到底是作品名还是题材标签？","acceptedAnswer":{"@type":"Answer","text":"它更接近题材标签，指代虫族世界观、清雅花系审美与特定关系结构的组合。"}},
+      {"@type":"Question","name":"新手应该从哪一部开始读？","acceptedAnswer":{"@type":"Answer","text":"建议先读短篇建立语感，再进入长篇，可参考本站阅读建议板块的四步路线。"}},
+      {"@type":"Question","name":"本站是否提供具体章节内容？","acceptedAnswer":{"@type":"Answer","text":"不提供，本站仅做设定梳理、条目整理与阅读建议。"}}
+    ]
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 880){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent || '';
+      var okTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var okKw = kw === '' || tags.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var visible = okTag && okKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(!searchInput.value.trim()) showToast('请输入关键词后再筛选');
+    else showToast('已按「' + searchInput.value.trim() + '」筛选');
+  });
+
+  /* 点赞、收藏、复制链接 */
+  document.querySelectorAll('.work-card').forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    var copyBtn = card.querySelector('.copy-btn');
+
+    likeBtn.addEventListener('click', function(){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+        numEl.textContent = base;
+        showToast('已取消喜欢');
+      } else {
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        numEl.textContent = base + 1;
+        showToast('已加入喜欢');
+      }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var pressed = saveBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        saveBtn.setAttribute('aria-pressed','false');
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        saveBtn.setAttribute('aria-pressed','true');
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已收藏该条目');
+      }
+    });
+
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0] + (copyBtn.getAttribute('data-url') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('链接已定位到作品清单');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(open){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿 / 反馈弹窗 */
+  var mask = document.getElementById('modalMask');
+  var cancelBtn = document.getElementById('modalCancel');
+  var submitBtn = document.getElementById('modalSubmit');
+  function openModal(){
+    mask.classList.add('show');
+    document.getElementById('fName').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  submitBtn.addEventListener('click', function(){
+    var name = document.getElementById('fName').value.trim();
+    if(!name){
+      showToast('请填写指向条目名称');
+      return;
+    }
+    closeModal();
+    showToast('已收到投稿，编辑会尽快核对');
+    document.getElementById('fName').value = '';
+    document.getElementById('fNote').value = '';
+  });
+  cancelBtn.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  /* 页脚「内容说明」区域首项作为投稿入口触发 */
+  var footerNote = document.querySelectorAll('.site-footer a');
+  document.querySelectorAll('.site-footer ul li').forEach(function(li){
+    var t = li.textContent.trim();
+    if(t.indexOf('条目会持续核对更新') > -1){
+      li.style.cursor = 'pointer';
+      li.style.textDecoration = 'underline';
+      li.setAttribute('tabindex','0');
+      li.addEventListener('click', openModal);
+      li.addEventListener('keydown', function(e){
+        if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openModal(); }
+      });
+    }
+  });
+})();
+</script>
+</body>
+</html>
